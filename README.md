@@ -38,5 +38,5 @@ Estou em busca da minha primeira oportunidade na área de tecnologia (**Estágio
 
 ## 📫 Contato
 
-- **LinkedIn:** [Lucas Mendes Leal](https://www.linkedin.com/in/lucas-mendes-leal-2b5b232a5) *(atualizar caso personalize a URL do perfil)*
+- **LinkedIn:** [Lucas Mendes Leal](https://www.linkedin.com/in/lucas-mendes-leal)
 - **GitHub:** [github.com/Lucas-Mendes-Leal](https://github.com/Lucas-Mendes-Leal)
